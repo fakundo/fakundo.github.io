@@ -127,4 +127,44 @@ module.exports = [
     href: "https://www.npmjs.com/package/react-transitioning",
     title: "[NPM PACKAGE] React transition components",
   },
+  {
+    href: "https://fakundo.github.io/react-view-transition-group/",
+    title: "[DOCS] React view transition component",
+  },
+  {
+    href: "https://github.com/fakundo/react-view-transition-group",
+    title: "[SOURCE] React view transition component",
+  },
+  {
+    href: "https://www.npmjs.com/package/react-view-transition-group",
+    title: "[NPM PACKAGE] React view transition component",
+  },
+  {
+    href: "https://fakundo.github.io/preact-view-transition-group/",
+    title: "[DOCS] Preact view transition component",
+  },
+  {
+    href: "https://github.com/fakundo/preact-view-transition-group",
+    title: "[SOURCE] Preact view transition component",
+  },
+  {
+    href: "https://www.npmjs.com/package/preact-view-transition-group",
+    title: "[NPM PACKAGE] Preact view transition component",
+  },
+  {
+    href: "https://fakundo.github.io/react-use-scroll-block/",
+    title: "[DOCS] React scroll lock hook",
+  },
+  {
+    href: "https://github.com/fakundo/react-use-scroll-block",
+    title: "[SOURCE] React scroll lock hook",
+  },
+  {
+    href: "https://www.npmjs.com/package/react-use-scroll-block",
+    title: "[NPM PACKAGE] React scroll lock hook",
+  },
+  {
+    href: "https://github.com/fakundo/qr-share-skill",
+    title: "[SOURCE] QR share skill for agents",
+  },
 ];
